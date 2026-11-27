@@ -1,0 +1,14 @@
+# dependencies & build output
+**/node_modules/
+**/dist/
+**/.angular/
+
+# uploaded files (runtime data)
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# environment & OS / editor files
+.env
+.DS_Store
+.vscode/
+.idea/
